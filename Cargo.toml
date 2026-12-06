@@ -1,0 +1,18 @@
+[package]
+name = "resilient-streaming-lab"
+version = "0.1.0"
+edition = "2021"
+description = "A reproducible synthetic laboratory for impairment, reordering, recovery and ordered event logs."
+publish = false
+
+[lib]
+name = "resilient_lab"
+path = "src/lib.rs"
+
+[[bin]]
+name = "resilient-lab"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+strip = true
