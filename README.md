@@ -1,5 +1,7 @@
 # resilient-streaming-lab
 
+[![CI](https://github.com/rustysockets/resilient-streaming-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/rustysockets/resilient-streaming-lab/actions/workflows/ci.yml)
+
 A small, dependency-free Rust laboratory that makes the behaviour of packet loss,
 reordering, bounded recovery and ordered event publication **observable and
 reproducible from a seed**.
